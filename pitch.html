@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NomadStay & Permit AI — питч</title>
+<meta name="description" content="Офлайн-первый маркетплейс юрт, гостевых домов и погранпропусков Кыргызстана. Питч для конкурса GDG.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#0b1f27;--ink:#eaf4f3;--mut:#9db4b9;--line:#264450;--teal:#4fb0cf;--purple:#8b78ff;--sun:#f2b705;--ok:#52c08a;--card:rgba(255,255,255,.045)}
+*{box-sizing:border-box}
+body{margin:0;background:
+ radial-gradient(900px 500px at 90% -10%,rgba(122,92,255,.35),transparent),
+ radial-gradient(800px 500px at -10% 10%,rgba(31,111,139,.55),transparent),
+ var(--bg);
+ color:var(--ink);font:16px/1.6 Onest,system-ui,-apple-system,Segoe UI,sans-serif;padding:28px 16px 80px}
+.wrap{max-width:980px;margin:0 auto}
+a{color:var(--teal)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.02em;background:linear-gradient(90deg,#4fb0cf,#a99bff 55%,#f2b705);-webkit-background-clip:text;background-clip:text;color:transparent}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;padding:9px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.btn.primary{background:linear-gradient(135deg,#ffd23f,#ff8a3d);border:0;color:#2a1500}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center;margin-bottom:34px}
+h1{font-size:clamp(30px,5.4vw,54px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px}
+h1 em{font-style:normal;color:var(--sun)}
+.lede{font-size:18px;color:var(--mut);margin:0 0 18px;max-width:56ch}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--mut);margin:0 6px 6px 0}
+.hero img{width:100%;border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 80px -40px #000}
+h2{font-size:22px;margin:34px 0 12px;letter-spacing:-.01em}
+h2::before{content:"";display:inline-block;width:8px;height:22px;border-radius:4px;background:linear-gradient(var(--sun),#ff7a3d);margin-right:10px;vertical-align:-3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.card b{display:block;font-size:15px;margin-bottom:4px}
+.card span{color:var(--mut);font-size:14px}
+.num{font-size:30px;font-weight:800;letter-spacing:-.02em;display:block;margin-bottom:2px}
+.k-teal{color:var(--teal)}.k-sun{color:var(--sun)}.k-ok{color:var(--ok)}.k-purple{color:#b3a6ff}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+td b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{border-left:3px solid var(--sun);padding:10px 14px;background:rgba(242,183,5,.08);border-radius:0 12px 12px 0;color:#f6e6b8;font-size:14px}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}.hero img{order:-1}body{padding:18px 12px 60px}}
+@media print{body{background:#fff;color:#111;padding:0;font-size:12px}.top,.actions,footer .print-hide{display:none}.card,.hero img{border:1px solid #bbb;box-shadow:none}h1{color:#111}h1 em{color:#a06b00}.lede,.card span,th,footer{color:#444}.brand{color:#111}a{color:#111}.note{background:#fff7dd;color:#3a2c00}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <div class="brand">NomadStay &amp; Permit AI</div>
+  <div class="actions">
+    <a class="btn" href="index.html">Открыть приложение</a>
+    <a class="btn" href="docs/PITCH.md">Полный питч</a>
+    <a class="btn primary" href="javascript:window.print()">Сохранить PDF</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div>
+    <span class="pill">GDG · Kyrgyzstan · 2026</span>
+    <span class="pill">PWA · Offline-first</span>
+    <span class="pill">$0 сервер</span>
+    <h1>Ночь в юрте под звёздами — <em>даже когда сети нет</em></h1>
+    <p class="lede">Офлайн-первый маркетплейс юрт, гостевых домов и погранпропусков
+    Кыргызстана. Бронь, оплата и карта работают в горах, где Booking.com бессилен.</p>
+    <a class="btn primary" href="index.html">Посмотреть демо за 60 секунд</a>
+  </div>
+  <img src="assets/og.png" alt="NomadStay: юрта, горы и звёзды">
+</div>
+
+<div class="grid">
+  <div class="card"><span class="num k-teal">8,5 млн</span><b>прибытий в КР</b><span>World Bank, 2019</span></div>
+  <div class="card"><span class="num k-sun">15%</span><b>комиссия с брони</b><span>плюс подписка оператора</span></div>
+  <div class="card"><span class="num k-ok">$0</span><b>сервер на пилоте</b><span>Cloudflare Workers + D1</span></div>
+  <div class="card"><span class="num k-purple">7</span><b>экранов в PWA</b><span>4 языка, карта, QR, пропуск</span></div>
+</div>
+
+<h2>Проблема</h2>
+<div class="grid">
+  <div class="card"><b>Нет связи</b><span>На яйлагах интернет исчезает за десятки километров до юрты. Онлайн-сервисы бесполезны.</span></div>
+  <div class="card"><b>Нет доверия</b><span>Брони в WhatsApp, предоплата на карту, никто не подтверждает наличие.</span></div>
+  <div class="card"><b>Нет пропуска</b><span>Кель-Суу — погранзона. Иностранец узнаёт об этом на КПП.</span></div>
+</div>
+
+<h2>Решение</h2>
+<table>
+  <tr><th>Экран</th><th>Что делает</th><th>Почему важно</th></tr>
+  <tr><td><b>Бронь юрты</b></td><td>Карта, цена, даты, QR-оплата владельцу</td><td>работает офлайн, без дублей</td></tr>
+  <tr><td><b>Кабинет владельца</b></td><td>объекты, фото, очередь, выплаты</td><td>владелец видит бронь сразу</td></tr>
+  <tr><td><b>Пропуск Кель-Суу</b></td><td>паспорт → поля → заявление</td><td>убирает поездку в Нарын</td></tr>
+  <tr><td><b>Операторам</b></td><td>календарь наличия и API</td><td>B2B-выручка</td></tr>
+  <tr><td><b>Путнику</b></td><td>112, чек-лист, координаты, разговорник</td><td>безопасность</td></tr>
+</table>
+
+<h2>Как это работает</h2>
+<div class="two">
+  <div class="card"><b>Офлайн-очередь</b><span>Бронь сохраняется на телефоне с ключом <code>client_id</code>. При появлении сети уходит в облако. Повторная отправка не создаёт дубль.</span></div>
+  <div class="card"><b>Приватность</b><span>Фото паспорта не хранится. В базе только маска <code>****1234</code> и SHA-256. Gemini обрабатывает изображение в памяти.</span></div>
+  <div class="card"><b>Бесплатный бэкенд</b><span>Cloudflare Worker + D1: 100 тыс. запросов/день, 5 ГБ, HTTPS, без холодного старта. Инструкция — в репозитории.</span></div>
+  <div class="card"><b>Google-стек</b><span>Gemini Vision для паспорта, Gemini для перевода чата, Google Maps для маршрутов, PWA-установка.</span></div>
+</div>
+
+<h2>Экономика</h2>
+<div class="two">
+  <div>
+    <table>
+      <tr><th>Поток</th><th>Ставка</th></tr>
+      <tr><td>Комиссия с брони</td><td><b>15%</b></td></tr>
+      <tr><td>Подписка оператора</td><td><b>4 000 сом/мес</b></td></tr>
+      <tr><td>Пропуск</td><td><b>300–500 сом</b></td></tr>
+      <tr><td>Сервер</td><td><b>$0</b> на free-tier</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <span class="num k-sun">120 000 сом</span>
+    <b>комиссия в примере</b>
+    <span>100 броней × 8 000 сом GMV × 15%.<br><br>
+    CAC владельца 3 000 сом, 50 броней в год → окупаемость меньше месяца.<br><br>
+    Это арифметика допущений, а не прогноз.</span>
+  </div>
+</div>
+
+<h2>Честный статус</h2>
+<div class="grid">
+  <div class="card"><b class="k-ok">Готово</b><span>PWA, 7 экранов, 4 языка, офлайн-карта, QR, API, D1, Gemini, PWA-кэш.</span></div>
+  <div class="card"><b class="k-sun">В работе</b><span>5 пилотных владельцев, договор с платёжным партнёром, проверка пропускного процесса.</span></div>
+  <div class="card"><b class="k-purple">0</b><span>платных броней. Мы не рисуем трекшн: следующие 90 дней — 20 реальных броней.</span></div>
+</div>
+<div class="note">Жюри проверяет не слайды, а продукт: откройте <a href="index.html">index.html</a>, включите «Нет сети» и забронируйте юрту. Всё остальное — в <a href="docs/PITCH.md">питче</a> и <a href="docs/FREE-SERVERS.md">инструкции по бесплатному деплою</a>.</div>
+
+<h2>Что просим</h2>
+<div class="grid">
+  <div class="card"><b>90 дней пилота</b><span>5 владельцев, 20 броней, 1 оператор.</span></div>
+  <div class="card"><b>Менторство</b><span>юрист по туризму/платежам, сообщество GDG.</span></div>
+  <div class="card"><b>Партнёрство</b><span>CBT Naryn, туроператоры Бишкека и Каракола.</span></div>
+</div>
+
+<footer>
+  <span>nomadstay355@gmail.com · GDG Kyrgyzstan</span>
+  <span class="print-hide"><a href="README.md">README</a> · <a href="docs/DEMO.md">сценарий демо</a> · <a href="docs/JUDGE-QA.md">ответы жюри</a></span>
+</footer>
+
+</div>
+</body>
+</html>

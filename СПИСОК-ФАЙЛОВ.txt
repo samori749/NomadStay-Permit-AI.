@@ -1,0 +1,49 @@
+# NomadStay & Permit AI - все файлы проекта
+# Сделано Жакыповым Сабитом
+#
+# Загружайте на GitHub ВСЮ папку целиком (перетаскиванием мыши),
+# сохраняя подпапки: assets/, js/, docs/, workers/, scripts/, .github/
+#
+# Всего файлов: 41
+
+.gitattributes
+.github/workflows/ci.yml
+.github/workflows/pages.yml
+.github/workflows/worker.yml
+.gitignore
+.nojekyll
+LICENSE
+README.md
+SECURITY.md
+assets/apple-touch-icon.png
+assets/icon-192.png
+assets/icon-512.png
+assets/icon-maskable-512.png
+assets/icon.svg
+assets/og.png
+assets/screenshot.jpg
+docs/ARCHITECTURE.md
+docs/DEMO.md
+docs/FREE-SERVERS.md
+docs/JUDGE-QA.md
+docs/PITCH-EN.md
+docs/PITCH.md
+docs/PRIVACY.md
+docs/ROADMAP.md
+index.html
+js/cloud.js
+js/config.js
+js/vendor/qrcode.min.js
+manifest.webmanifest
+pitch.html
+scripts/check.py
+scripts/make_assets.py
+sw.js
+workers/api/README.md
+workers/api/package.json
+workers/api/schema.sql
+workers/api/src/index.js
+workers/api/wrangler.toml
+workers/supabase/schema.sql
+КАК-ЗАГРУЗИТЬ-НА-GITHUB.md
+СПИСОК-ФАЙЛОВ.txt
